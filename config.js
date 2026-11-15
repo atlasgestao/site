@@ -1,6 +1,6 @@
 window.ATLAS_SITE = {
  "whats": "5575982913561",
- "versao": "3.13.0",
+ "versao": "3.19.3",
  "download": "https://github.com/atlasgestao/atualizacoes/releases/download/canal-estavel/AtlasGestao.exe",
  "usuarios": 5,
  "extra": 20,
